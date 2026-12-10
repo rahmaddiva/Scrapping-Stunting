@@ -1,0 +1,18 @@
+# Python virtual environment (Scrapling + deps)
+.venv/
+
+# Logged-in session cookie (SECRET — never commit)
+.session_cookie
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Scraped data (large, fully regenerable via scripts/scrape_all.py)
+data/
+
+# Intermediate HTML for PDF rendering (regenerable via scripts/md_to_html.py)
+reports/*.html
+
+# Input snapshot Excel PLKB (sumber data mentah, tidak di-commit)
+/Data Capaian Layanan - Bina Bangda*.xlsx
