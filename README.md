@@ -146,5 +146,5 @@ set SIGENTING_TOKEN=<token>
   `reports/*.html` (perantara render PDF), dan Excel input snapshot PLKB.
 - Token SIGENTING dibaca dari env `SIGENTING_TOKEN` — tidak pernah ditulis
   ke file di repo.
-- Repo ini **private**; laporan memuat data agregat kependudukan/kesehatan
-  Kab. Tanah Laut.
+- Repo ini **public**; yang di-commit hanya script, README, dan laporan
+  agregat — data mentah hasil scrape (`data/`) dan kredensial tidak ikut.
